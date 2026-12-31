@@ -172,7 +172,8 @@ export async function drawPromiseCard({ firstName, promise }: PromiseCard): Prom
   line(greeting, 588, greetingSize, INK);
   line("May God’s promises guide your journey in 2027.", 638, 31, INK);
 
-  // Verses, scaled together until they fit the space that is left.
+  // Verses, as large as they can be with each language on one or two lines. Longer
+  // verses (on cards saved before the list was shortened) use more lines, not tiny text.
   const top = 690;
   const bottom = 1312;
   const layout = (scale: number) => {
@@ -193,11 +194,15 @@ export async function drawPromiseCard({ firstName, promise }: PromiseCard): Prom
         return { ...block, text, y };
       });
     });
-    return { lines, height };
+    const tooLong = [promise.te, promise.en].some((text, i) => {
+      ctx.font = `${blocks[i * 2].size}px ${blocks[i * 2].family}`;
+      return wrap(ctx, text, TEXT_WIDTH).length > 2;
+    });
+    return { lines, height, tooLong };
   };
-  let scale = 1.12;
+  let scale = 1.5;
   let verses = layout(scale);
-  while (verses.height > bottom - top && scale > 0.5) {
+  while ((verses.height > bottom - top && scale > 0.5) || (verses.tooLong && scale > 1)) {
     scale -= 0.02;
     verses = layout(scale);
   }

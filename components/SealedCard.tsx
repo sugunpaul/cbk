@@ -1,3 +1,5 @@
+import type { CSSProperties } from "react";
+
 /** The closed card. Holds no promise, because none has been chosen yet. */
 export function SealedCard() {
   return (
@@ -9,7 +11,9 @@ export function SealedCard() {
             const outer = i % 2 ? 108 : 138;
             const point = (r: number) =>
               `${(150 - Math.cos(angle) * r).toFixed(1)} ${(150 - Math.sin(angle) * r).toFixed(1)}`;
-            return <path key={i} d={`M${point(62)} L${point(outer)}`} />;
+            // --ray counts outward from the middle, so the landing page can draw them in turn.
+            const style = { "--ray": Math.abs(i - 12) } as CSSProperties;
+            return <path key={i} className="ray" pathLength={1} style={style} d={`M${point(62)} L${point(outer)}`} />;
           })}
           <path d="M100 150 A50 50 0 0 1 200 150" />
           <path d="M20 150 H280" />

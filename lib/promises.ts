@@ -7,92 +7,65 @@ import type { BiblePromise } from "./types";
 //
 // English: World English Bible (public domain).
 // Telugu: Indian Revised Version (IRV) Telugu 2019, (c) 2017 Bridge Connectivity
-// Solutions, CC BY-SA 4.0. Wording is unchanged; unpaired quotation marks were
-// tidied. Keep the credit line on the card if you keep this text.
-const PROMISES: BiblePromise[] = [
+// Solutions, CC BY-SA 4.0. Keep the credit line on the card if you keep this text.
+//
+// Short on purpose, so each language fits on two lines. Some are part of a verse,
+// but the words are exactly the translation's; only opening capitals and the
+// punctuation at either end were tidied.
+export const PROMISES: BiblePromise[] = [
   {
-    reference: "Jeremiah 29:11",
-    referenceTe: "యిర్మీయా 29:11",
-    en: "“For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.”",
-    te: "‘ఎందుకంటే, మీ కోసం నేను ఉద్దేశించిన ప్రణాళికలు నాకే తెలుసు,’ ఇది యెహోవా వాక్కు. ‘అవి మీకు ఒక భవిష్యత్తునూ, నిరీక్షణనూ కలిగించే సమాధానకరమైన ప్రణాళికలే. అవి హానికరమైనవి కావు.’",
+    reference: "Haggai 2:19",
+    referenceTe: "హగ్గయి 2:19",
+    en: "From today I will bless you.",
+    te: "ఇది మొదలు నేను మిమ్మల్ని ఆశీర్వదిస్తాను.",
   },
   {
     reference: "Isaiah 43:19",
     referenceTe: "యెషయా 43:19",
-    en: "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
-    te: "ఇదిగో, నేనొక కొత్త కార్యం చేస్తున్నాను. అది ఇప్పటికే మొదలైంది. మీరు దాన్ని గమనించరా? నేను అరణ్యంలో దారి నిర్మిస్తాను. ఎడారిలో నదులు ప్రవహింపజేస్తాను.",
+    en: "Behold, I will do a new thing.",
+    te: "ఇదిగో, నేనొక కొత్త కార్యం చేస్తున్నాను.",
   },
   {
-    reference: "Isaiah 43:2",
-    referenceTe: "యెషయా 43:2",
-    en: "When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.",
-    te: "నువ్వు ప్రవాహాలను దాటేటప్పుడు నేను నీకు తోడుగా ఉంటాను. నదులగుండా వెళ్ళేటప్పుడు అవి నిన్ను ముంచివేయవు. నువ్వు అగ్నిగుండా నడచినా కాలిపోవు, జ్వాలలు నీకు కీడు చేయవు",
+    reference: "Revelation 21:5",
+    referenceTe: "ప్రకటన 21:5",
+    en: "“Behold, I am making all things new.”",
+    te: "“చూడండి, అన్నిటినీ కొత్తవిగా చేస్తున్నాను.”",
   },
   {
-    reference: "Psalm 32:8",
-    referenceTe: "కీర్తనలు 32:8",
-    en: "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.",
-    te: "నీకు ఉపదేశం చేస్తాను. నువ్వు నడవాల్సిన మార్గం నీకు బోధిస్తాను. నీ మీద నా దృష్టి ఉంచి నీకు ఉపదేశం చేస్తాను.",
+    reference: "Isaiah 60:1",
+    referenceTe: "యెషయా 60:1",
+    en: "Arise, shine; for your light has come, and the LORD’s glory has risen on you!",
+    te: "లే, ప్రకాశించు! నీకు వెలుగు వచ్చింది. యెహోవా మహిమ నీ మీద ఉదయించింది.",
   },
   {
     reference: "Joshua 1:9",
     referenceTe: "యెహోషువ 1:9",
-    en: "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.",
-    te: "నేను ఆజ్ఞ ఇచ్చాను గదా, నిబ్బరం కలిగి ధైర్యంగా ఉండు, దిగులు పడకు, భయపడకు. నీవు నడిచే మార్గమంతా నీ దేవుడైన యెహోవా నీకు తోడుగా ఉంటాడు.",
+    en: "The LORD your God is with you wherever you go.",
+    te: "నీవు నడిచే మార్గమంతా నీ దేవుడైన యెహోవా నీకు తోడుగా ఉంటాడు.",
   },
   {
-    reference: "Philippians 4:19",
-    referenceTe: "ఫిలిప్పీయులకు 4:19",
-    en: "My God will supply every need of yours according to his riches in glory in Christ Jesus.",
-    te: "కాగా నా దేవుడు తన ఐశ్వర్యంతో క్రీస్తు యేసు మహిమలో మీ ప్రతి అవసరాన్నీ తీరుస్తాడు.",
+    reference: "Deuteronomy 31:8",
+    referenceTe: "ద్వితీయోపదేశకాండము 31:8",
+    en: "The LORD himself is who goes before you. He will be with you.",
+    te: "నీకు ముందుగా వెళ్ళేవాడు యెహోవాయే. ఆయన నీతో ఉంటాడు.",
+  },
+  {
+    reference: "Exodus 33:14",
+    referenceTe: "నిర్గమకాండము 33:14",
+    en: "“My presence will go with you, and I will give you rest.”",
+    te: "“నా సన్నిధి నీకు తోడుగా వస్తుంది. నేను నీకు నెమ్మది కలుగజేస్తాను.”",
+  },
+  {
+    reference: "Isaiah 41:10",
+    referenceTe: "యెషయా 41:10",
+    en: "I will strengthen you. Yes, I will help you.",
+    te: "నేను నిన్ను బలపరుస్తాను. నీకు సహాయం చేస్తాను.",
   },
   {
     reference: "Isaiah 40:31",
     referenceTe: "యెషయా 40:31",
-    en: "But those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
-    te: "అయితే యెహోవా కోసం కనిపెట్టే వారు నూతన బలం పొందుతారు. వారు పక్షిరాజుల్లాగా రెక్కలు చాపి పైకి ఎగురుతారు. అలసిపోకుండా పరుగెత్తుతారు, సోలిపోకుండా నడిచిపోతారు.",
-  },
-  {
-    reference: "Psalm 23:1",
-    referenceTe: "కీర్తనలు 23:1",
-    en: "The LORD is my shepherd; I shall lack nothing.",
-    te: "యెహోవా నా కాపరి. నాకు ఏ లోటూ లేదు.",
-  },
-  {
-    reference: "Psalm 121:7",
-    referenceTe: "కీర్తనలు 121:7",
-    en: "The LORD will keep you from all evil. He will keep your soul.",
-    te: "ఎలాంటి ప్రమాదం జరగకుండా యెహోవా నిన్ను కాపాడతాడు. నీ ప్రాణాన్ని కాపాడేది ఆయనే.",
-  },
-  {
-    reference: "Psalm 121:8",
-    referenceTe: "కీర్తనలు 121:8",
-    en: "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
-    te: "ఇకనుండి అన్ని వేళలా నువ్వు చేసే వాటన్నిటిలో యెహోవా నిన్ను కాపాడతాడు.",
-  },
-  {
-    reference: "Proverbs 3:6",
-    referenceTe: "సామెతలు 3:6",
-    en: "In all your ways acknowledge him, and he will make your paths straight.",
-    te: "ఆయన అధికారానికి నిన్ను నీవు అప్పగించుకో. అప్పుడు ఆయన నీ మార్గాలన్నీ సరళం చేస్తాడు.",
-  },
-  {
-    reference: "Matthew 11:28",
-    referenceTe: "మత్తయి 11:28",
-    en: "“Come to me, all you who labor and are heavily burdened, and I will give you rest.”",
-    te: "“మోయలేని బరువు మోస్తూ అలిసిపోయిన మీరంతా నా దగ్గరికి రండి. నేను మీకు విశ్రాంతి నిస్తాను.”",
-  },
-  {
-    reference: "John 14:27",
-    referenceTe: "యోహాను 14:27",
-    en: "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.",
-    te: "శాంతి మీకిచ్చి వెళ్తున్నాను. నా శాంతి మీకు ఇస్తున్నాను. లోకం ఇచ్చినట్టుగా కాదు. మీ హృదయం కలవరం చెందనివ్వకండి, భయపడకండి.",
-  },
-  {
-    reference: "Psalm 65:11",
-    referenceTe: "కీర్తనలు 65:11",
-    en: "You crown the year with your bounty. Your carts overflow with abundance.",
-    te: "సంవత్సరమంతటికీ నీ మంచితనం ఒక కిరీటంగా ఉంది. నీ రథ చక్రాల జాడలు సారం ఒలికిస్తున్నాయి.",
+    en: "Those who wait for the LORD will renew their strength.",
+    te: "యెహోవా కోసం కనిపెట్టే వారు నూతన బలం పొందుతారు.",
   },
   {
     reference: "Philippians 4:13",
@@ -101,34 +74,64 @@ const PROMISES: BiblePromise[] = [
     te: "నన్ను బలపరచే వాడి ద్వారా నేను సమస్తాన్నీ చేయగలను.",
   },
   {
-    reference: "2 Thessalonians 3:3",
-    referenceTe: "2 థెస్సలొనీకయులకు 3:3",
-    en: "But the Lord is faithful, who will establish you and guard you from the evil one.",
-    te: "అయితే ప్రభువు నమ్మదగినవాడు. ఆయన మిమ్మల్ని స్థిరపరచి దుష్టుడి నుండి కాపాడతాడు.",
+    reference: "Matthew 19:26",
+    referenceTe: "మత్తయి 19:26",
+    en: "“With God all things are possible.”",
+    te: "“దేవునికి సమస్తమూ సాధ్యమే.”",
   },
   {
-    reference: "Lamentations 3:23",
-    referenceTe: "విలాపవాక్యములు 3:23",
-    en: "They are new every morning. Great is your faithfulness.",
-    te: "ప్రతి రోజూ మళ్ళీ కొత్తగా ఆయన దయగల చర్యలు చేస్తాడు. నీ నమ్మకత్వం ఎంతో గొప్పది!",
+    reference: "Romans 8:31",
+    referenceTe: "రోమీయులకు 8:31",
+    en: "If God is for us, who can be against us?",
+    te: "దేవుడు మన పక్షాన ఉండగా మనకు విరోధి ఎవడు?",
   },
   {
-    reference: "Isaiah 58:11",
-    referenceTe: "యెషయా 58:11",
-    en: "And the LORD will guide you continually, satisfy your soul in dry places, and make your bones strong. You will be like a watered garden, and like a spring of water whose waters don’t fail.",
-    te: "అప్పుడు యెహోవా ఎప్పటికీ నీకు దారి చూపుతూ ఉంటాడు. ఎండిపోయిన నీ ఆత్మను తృప్తిపరుస్తాడు. నీ ఎముకలను బలపరుస్తాడు. నువ్వు నీరు కట్టిన తోటలాగా ఉంటావు. ఎన్నడూ ఆగని నీటి ఊటలాగా ఉంటావు.",
+    reference: "Psalm 23:1",
+    referenceTe: "కీర్తనలు 23:1",
+    en: "The LORD is my shepherd; I shall lack nothing.",
+    te: "యెహోవా నా కాపరి. నాకు ఏ లోటూ లేదు.",
   },
   {
-    reference: "Psalm 91:11",
-    referenceTe: "కీర్తనలు 91:11",
-    en: "For he will put his angels in charge of you, to guard you in all your ways.",
-    te: "నువ్వు చేసే వాటన్నిటిలో నిన్ను కాపాడడానికి ఆయన తన దూతలను పురమాయిస్తాడు.",
+    reference: "Psalm 29:11",
+    referenceTe: "కీర్తనలు 29:11",
+    en: "The LORD will bless his people with peace.",
+    te: "యెహోవా తన ప్రజలకు శాంతిని ఆశీర్వాదంగా ఇస్తాడు.",
+  },
+  {
+    reference: "Psalm 37:4",
+    referenceTe: "కీర్తనలు 37:4",
+    en: "Delight yourself in the LORD, and he will give you the desires of your heart.",
+    te: "యెహోవాలో ఆనందించు. నీ హృదయంలోని ఆశలన్నిటినీ ఆయన తీరుస్తాడు.",
   },
   {
     reference: "Psalm 46:1",
     referenceTe: "కీర్తనలు 46:1",
     en: "God is our refuge and strength, a very present help in trouble.",
     te: "దేవుడు మన ఆశ్రయం. మన బలం. సమస్యల్లో మన తక్షణ సహాయం.",
+  },
+  {
+    reference: "Psalm 118:14",
+    referenceTe: "కీర్తనలు 118:14",
+    en: "The LORD is my strength and song. He has become my salvation.",
+    te: "యెహోవా నా బలం, నా గానం. ఆయనే నా రక్షణాధారం.",
+  },
+  {
+    reference: "Psalm 119:105",
+    referenceTe: "కీర్తనలు 119:105",
+    en: "Your word is a lamp to my feet, and a light for my path.",
+    te: "నీ వాక్కు నా పాదాలకు దీపం, నా దారిలో వెలుగు.",
+  },
+  {
+    reference: "Psalm 121:7",
+    referenceTe: "కీర్తనలు 121:7",
+    en: "The LORD will keep you from all evil.",
+    te: "ఎలాంటి ప్రమాదం జరగకుండా యెహోవా నిన్ను కాపాడతాడు.",
+  },
+  {
+    reference: "Proverbs 16:3",
+    referenceTe: "సామెతలు 16:3",
+    en: "Commit your deeds to the LORD, and your plans shall succeed.",
+    te: "నీ పనుల భారమంతా యెహోవా మీద ఉంచు. అప్పుడు నీ ఆలోచనలు సఫలం అవుతాయి.",
   },
 ];
 

@@ -250,6 +250,35 @@ button:disabled, [aria-disabled="true"] { cursor: default; opacity: 0.75; }
   .flip { width: min(29rem, 62svh); }
   .reveal-actions { grid-template-columns: 1fr; width: 100%; }
 }
+/* Landing motion: the sun rises, the card's rays spread, then the card floats in the light.
+   The button only fades, so it never moves under a finger. */
+@media (prefers-reduced-motion: no-preference) {
+  .scene-sun { animation: sun-rise 2.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+  .scene-stars { animation: twinkle 5s 2s ease-in-out infinite alternate; }
+  .landing-text > * { animation: rise-in 1s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+  .landing-text > h1 { animation-delay: 0.1s; }
+  .landing-text > .lead { animation-delay: 0.2s; }
+  .landing-action { animation: fade-in 0.8s 0.3s ease-out backwards; }
+  .landing-card { animation: card-in 1.4s 0.15s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+  .landing-card .sealed { overflow: hidden; animation: float 7s 1.55s ease-in-out infinite; }
+  .landing-card .ray {
+    stroke-dasharray: 1; animation: ray-out 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+    animation-delay: calc(0.7s + var(--ray) * 0.06s);
+  }
+  .landing-card .sealed::after {
+    content: ""; position: absolute; inset: -20% 0; translate: -130%; pointer-events: none;
+    background: linear-gradient(105deg, transparent 30%, rgb(255 236 190 / 0.3) 50%, transparent 70%);
+    animation: gleam 7s 2.2s ease-in-out infinite;
+  }
+}
+@keyframes sun-rise { from { opacity: 0.25; translate: -50% 60%; } }
+@keyframes twinkle { to { opacity: 0.45; } }
+@keyframes rise-in { from { opacity: 0; translate: 0 1.4rem; } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes card-in { from { opacity: 0; translate: 0 3rem; rotate: 3deg; } }
+@keyframes float { 50% { translate: 0 -0.7rem; } }
+@keyframes ray-out { from { opacity: 0; stroke-dashoffset: 1; } }
+@keyframes gleam { 0% { translate: -130%; } 30%, 100% { translate: 130%; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { transition: none !important; }
   .spinner { animation-duration: 2.4s; }
